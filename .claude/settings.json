@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker version *)",
+      "Bash(kubectl version *)",
+      "Bash(minikube version *)",
+      "Bash(kind version *)",
+      "Bash(go version *)",
+      "Bash(docker context *)",
+      "Bash(kubectl config *)",
+      "Bash(kubectl apply *)",
+      "Bash(echo \"--- exit: $? ---\")",
+      "Bash(go install *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(go env *)",
+      "Bash(ls \"$\\(go env GOPATH\\)/bin\")",
+      "Bash(go build *)",
+      "Bash(echo \"build exit: $?\")",
+      "Read(//tmp/**)"
+    ]
+  }
+}
